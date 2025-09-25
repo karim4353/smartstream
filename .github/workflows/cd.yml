@@ -1,0 +1,11 @@
+name: CD (skeleton)
+on:
+  push:
+    branches: [ main ]
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Placeholder deploy
+        run: echo "Deploy steps (Terraform/CDK) would run here. Use $[PLACEHOLDER] for secrets."

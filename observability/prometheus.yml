@@ -1,0 +1,6 @@
+global:
+  scrape_interval: 5s
+scrape_configs:
+  - job_name: 'services'
+    static_configs:
+      - targets: ['ingestion:8081','processor:8084','store:8082','api:8080','auth:8083']

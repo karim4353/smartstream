@@ -1,0 +1,15 @@
+README.md — Quickstart, privacy notice, 5–10 minute demo
+LICENSE — MIT license
+.gitignore — Git ignore rules
+package_manifest.txt — This manifest file (one-line descriptions)
+.env.example — Environment variable placeholders with $[PLACEHOLDER] tokens
+docker-compose.yml — Local stack: NATS, Postgres, Jaeger, Prometheus, Grafana, DynamoDB Local, and services (built)
+services/ — Microservice folders: ingestion, processor, store, api, auth, analytics, worker
+frontend/ — React + TypeScript dashboard (source)
+simulator/ — Event simulator (Go)
+tools/ — Helper scripts: run_demo.sh, load_test.sh
+observability/ — Prometheus scrape config, Grafana dashboard sample
+infra/terraform/ — Example-only Terraform skeleton with cost warning
+docs/ — Architecture, security, dev setup, cost estimate, observability
+tests/ — Integration and load test scripts
+data/ — Small synthetic data sample_iot.json

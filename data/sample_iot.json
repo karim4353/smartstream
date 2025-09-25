@@ -1,0 +1,12 @@
+[
+  {
+    "device_id": "devA",
+    "value": 12.3,
+    "ts": 1700000000
+  },
+  {
+    "device_id": "devB",
+    "value": 7.8,
+    "ts": 1700000060
+  }
+]

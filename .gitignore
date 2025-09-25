@@ -1,0 +1,12 @@
+# Go
+/bin/
+/vendor/
+*.exe
+*.log
+
+# Node
+node_modules/
+
+# IDE
+.vscode/
+.idea/
